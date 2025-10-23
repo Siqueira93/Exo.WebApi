@@ -8558,19 +8558,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\VANESSA SIQUEIRA\\.nuget\\packages\\": {}
+    "C:\\Users\\civil.raul.siqueira\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\VANESSA SIQUEIRA\\Downloads\\SENAI\\UC14\\ATIVIDADE3\\MATERIAL-PARA-O-ALUNO-FAZER-ATIVIDADE\\Exo.WebApi\\Exo.WebApi.csproj",
+      "projectUniqueName": "C:\\Users\\civil.raul.siqueira\\Desktop\\PESSOAL\\SENAI\\UC14-Desenvolvimento de APIs\\Atividade 4 -\\MATERIAL-PARA-O-ALUNO-FAZER-ATIVIDADE\\Exo.WebApi\\Exo.WebApi.csproj",
       "projectName": "Exo.WebApi",
-      "projectPath": "C:\\Users\\VANESSA SIQUEIRA\\Downloads\\SENAI\\UC14\\ATIVIDADE3\\MATERIAL-PARA-O-ALUNO-FAZER-ATIVIDADE\\Exo.WebApi\\Exo.WebApi.csproj",
-      "packagesPath": "C:\\Users\\VANESSA SIQUEIRA\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\VANESSA SIQUEIRA\\Downloads\\SENAI\\UC14\\ATIVIDADE3\\MATERIAL-PARA-O-ALUNO-FAZER-ATIVIDADE\\Exo.WebApi\\obj\\",
+      "projectPath": "C:\\Users\\civil.raul.siqueira\\Desktop\\PESSOAL\\SENAI\\UC14-Desenvolvimento de APIs\\Atividade 4 -\\MATERIAL-PARA-O-ALUNO-FAZER-ATIVIDADE\\Exo.WebApi\\Exo.WebApi.csproj",
+      "packagesPath": "C:\\Users\\civil.raul.siqueira\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\civil.raul.siqueira\\Desktop\\PESSOAL\\SENAI\\UC14-Desenvolvimento de APIs\\Atividade 4 -\\MATERIAL-PARA-O-ALUNO-FAZER-ATIVIDADE\\Exo.WebApi\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\VANESSA SIQUEIRA\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\civil.raul.siqueira\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net6.0"
